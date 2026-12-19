@@ -1,0 +1,10 @@
+# Dataset mentah tidak di-commit (besar & berlisensi); hanya README-nya
+Dataset/*
+!Dataset/README.md
+# Artefak model & cache
+*.joblib
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+*.zip
