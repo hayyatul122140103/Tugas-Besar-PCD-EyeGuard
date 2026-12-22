@@ -1,0 +1,20 @@
+=== eye_cls ===
+task_name: eye_cls
+elapsed_sec: 1049.88
+batch_used: 4
+ram_before_gb: 5.21
+ram_after_gb: 5.17
+total_ram_gb: 5.85
+save_dir: D:\TUBES pcd\runs\eye_cls
+best_model: D:\TUBES pcd\models\eye_best.pt
+
+=== yawn_cls ===
+task_name: yawn_cls
+elapsed_sec: 660.34
+batch_used: 4
+ram_before_gb: 5.17
+ram_after_gb: 5.34
+total_ram_gb: 5.85
+save_dir: D:\TUBES pcd\runs\yawn_cls
+best_model: D:\TUBES pcd\models\yawn_best.pt
+

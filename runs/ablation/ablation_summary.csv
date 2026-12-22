@@ -1,0 +1,4 @@
+experiment,dataset_group,preprocessing,total_test_samples,accuracy,precision_macro,recall_macro,f1_macro,confusion_matrix,train_time_sec,eval_time_sec,batch_used,weight_path
+eye_no_clahe,eye,Tanpa CLAHE; hanya letterbox padding 224x224 + augmentasi train standar,146,1.0,1.0,1.0,1.0,"[[73, 0], [0, 73]]",794.6,3.1,4,D:\TUBES pcd\runs\ablation\weights\eye_no_clahe_best.pt
+yawn_no_clahe,yawn,Tanpa CLAHE; YuNet face crop (margin 12%) + letterbox padding 224x224 + augmentasi train,146,0.993151,0.993243,0.993151,0.99315,"[[73, 0], [1, 72]]",439.9,3.14,4,D:\TUBES pcd\runs\ablation\weights\yawn_no_clahe_best.pt
+yawn_no_yunet,yawn,Tanpa YuNet face crop (frame utuh); CLAHE + letterbox padding 224x224 + augmentasi train,146,0.993151,0.993243,0.993151,0.99315,"[[73, 0], [1, 72]]",1438.78,2.8,4,D:\TUBES pcd\runs\ablation\weights\yawn_no_yunet_best.pt

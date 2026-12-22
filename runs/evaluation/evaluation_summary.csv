@@ -1,0 +1,3 @@
+model_key,display_name,total_samples,class_counts,accuracy,precision_macro,recall_macro,f1_macro,precision_weighted,recall_weighted,f1_weighted
+eye,Model Kondisi Mata (Closed vs Open),146,"{'Closed': 73, 'Open': 73}",1.0,1.0,1.0,1.0,1.0,1.0,1.0
+yawn,Model Kondisi Menguap (no_yawn vs yawn),146,"{'no_yawn': 73, 'yawn': 73}",0.9932,0.9932,0.9932,0.9932,0.9932,0.9932,0.9932

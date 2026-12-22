@@ -1,0 +1,74 @@
+LAPORAN BASELINE KLASIK: HOG + SVM VS YOLO26n-cls
+==============================================================================
+Parameter HOG:
+  - Ukuran Gambar    : (128, 128)
+  - Orientations     : 9
+  - Pixels per cell  : (8, 8)
+  - Cells per block  : (2, 2) [block_size=(16, 16), stride=(8, 8)]
+  - Normalisasi Fitur: StandardScaler + SVC (Pipeline)
+
+------------------------------------------------------------------------------
+MODEL: Eye Classification (Closed vs Open) | Best Params: {'kernel': 'rbf', 'C': 1.0}
+Test Samples : 146 {'Closed': 73, 'Open': 73}
+Accuracy     : 95.21%
+Balanced Acc : 95.21%
+Precision(M) : 95.21% | Per kelas: {'Closed': 0.9583, 'Open': 0.9459}
+Recall(M)    : 95.21% | Per kelas: {'Closed': 0.9452, 'Open': 0.9589}
+F1-Score(M)  : 95.21% | Per kelas: {'Closed': 0.9517, 'Open': 0.9524}
+F1-Weighted  : 95.21%
+Sensitivity  : 94.52% | Specificity: 95.89%
+MCC          : 0.9042 | ROC-AUC: 0.9921
+Confusion Matrix: [[69, 4], [3, 70]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+      Closed     0.9583    0.9452    0.9517        73
+        Open     0.9459    0.9589    0.9524        73
+
+    accuracy                         0.9521       146
+   macro avg     0.9521    0.9521    0.9521       146
+weighted avg     0.9521    0.9521    0.9521       146
+
+------------------------------------------------------------------------------
+MODEL: Yawn Classification (no_yawn vs yawn) | Best Params: {'kernel': 'rbf', 'C': 1.0}
+Test Samples : 146 {'no_yawn': 73, 'yawn': 73}
+Accuracy     : 96.58%
+Balanced Acc : 96.58%
+Precision(M) : 96.65% | Per kelas: {'no_yawn': 0.9474, 'yawn': 0.9857}
+Recall(M)    : 96.58% | Per kelas: {'no_yawn': 0.9863, 'yawn': 0.9452}
+F1-Score(M)  : 96.57% | Per kelas: {'no_yawn': 0.9664, 'yawn': 0.965}
+F1-Weighted  : 96.57%
+Sensitivity  : 94.52% | Specificity: 98.63%
+MCC          : 0.9323 | ROC-AUC: 0.9966
+Confusion Matrix: [[72, 1], [4, 69]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+     no_yawn     0.9474    0.9863    0.9664        73
+        yawn     0.9857    0.9452    0.9650        73
+
+    accuracy                         0.9658       146
+   macro avg     0.9665    0.9658    0.9657       146
+weighted avg     0.9665    0.9658    0.9657       146
+
+==============================================================================
+TABEL PERBANDINGAN: HOG + SVM vs YOLO26n-cls (DATA TEST YANG SAMA)
+==============================================================================
+
+[Eye (Closed vs Open)]
+Metrik               | HOG + SVM       | YOLO26n-cls    
+--------------------------------------------------------
+Accuracy             |         95.21% |        100.00%
+Precision (Macro)    |         95.21% |        100.00%
+Recall (Macro)       |         95.21% |        100.00%
+F1-Score (Macro)     |         95.21% |        100.00%
+
+[Yawn (no_yawn vs yawn)]
+Metrik               | HOG + SVM       | YOLO26n-cls    
+--------------------------------------------------------
+Accuracy             |         96.58% |         99.32%
+Precision (Macro)    |         96.65% |         99.32%
+Recall (Macro)       |         96.58% |         99.32%
+F1-Score (Macro)     |         96.57% |         99.31%

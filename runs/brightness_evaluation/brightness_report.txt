@@ -1,0 +1,130 @@
+LAPORAN EVALUASI RANDOM BRIGHTNESS AUGMENTATION (MODEL MATA)
+==============================================================================
+
+1. Perubahan Augmentasi:
+   - Menambahkan Random Brightness Augmentation pada kanal V (HSV) sebelum CLAHE
+     khusus pada split train (val & test tidak diberi augmentasi acak).
+   - Rentang brightness: Sangat gelap (0.40-0.60), Gelap (0.60-0.80),
+     Normal (0.80-1.20), Terang (1.20-1.50), seimbang pada Closed & Open.
+
+2. Konfigurasi Training:
+   - Model: yolo26n-cls.pt | imgsz=224 | epochs=20 | patience=5 | batch=4 | cpu | seed=42
+   - Bobot baru: D:\TUBES pcd\models\eye_brightness_best.pt
+
+3. Hasil Pengujian Per Kondisi Pencahayaan:
+------------------------------------------------------------------------------
+[Test Set Asli (dataset_eye/test)] eye_best (Lama)
+  Accuracy=100.00%, Precision=100.00%, Recall=100.00%, F1=100.00%
+  Open salah diprediksi Closed: 0 / 73
+  Confusion Matrix: [[73, 0], [0, 73]]
+              precision    recall  f1-score   support
+
+      Closed     1.0000    1.0000    1.0000        73
+        Open     1.0000    1.0000    1.0000        73
+
+    accuracy                         1.0000       146
+   macro avg     1.0000    1.0000    1.0000       146
+weighted avg     1.0000    1.0000    1.0000       146
+
+
+[Test Set Asli (dataset_eye/test)] eye_brightness_best (Baru)
+  Accuracy=100.00%, Precision=100.00%, Recall=100.00%, F1=100.00%
+  Open salah diprediksi Closed: 0 / 73
+  Confusion Matrix: [[73, 0], [0, 73]]
+              precision    recall  f1-score   support
+
+      Closed     1.0000    1.0000    1.0000        73
+        Open     1.0000    1.0000    1.0000        73
+
+    accuracy                         1.0000       146
+   macro avg     1.0000    1.0000    1.0000       146
+weighted avg     1.0000    1.0000    1.0000       146
+
+
+[Gelap (0.50x)] eye_best (Lama)
+  Accuracy=100.00%, Precision=100.00%, Recall=100.00%, F1=100.00%
+  Open salah diprediksi Closed: 0 / 73
+  Confusion Matrix: [[73, 0], [0, 73]]
+              precision    recall  f1-score   support
+
+      Closed     1.0000    1.0000    1.0000        73
+        Open     1.0000    1.0000    1.0000        73
+
+    accuracy                         1.0000       146
+   macro avg     1.0000    1.0000    1.0000       146
+weighted avg     1.0000    1.0000    1.0000       146
+
+
+[Gelap (0.50x)] eye_brightness_best (Baru)
+  Accuracy=100.00%, Precision=100.00%, Recall=100.00%, F1=100.00%
+  Open salah diprediksi Closed: 0 / 73
+  Confusion Matrix: [[73, 0], [0, 73]]
+              precision    recall  f1-score   support
+
+      Closed     1.0000    1.0000    1.0000        73
+        Open     1.0000    1.0000    1.0000        73
+
+    accuracy                         1.0000       146
+   macro avg     1.0000    1.0000    1.0000       146
+weighted avg     1.0000    1.0000    1.0000       146
+
+
+[Normal (1.00x)] eye_best (Lama)
+  Accuracy=100.00%, Precision=100.00%, Recall=100.00%, F1=100.00%
+  Open salah diprediksi Closed: 0 / 73
+  Confusion Matrix: [[73, 0], [0, 73]]
+              precision    recall  f1-score   support
+
+      Closed     1.0000    1.0000    1.0000        73
+        Open     1.0000    1.0000    1.0000        73
+
+    accuracy                         1.0000       146
+   macro avg     1.0000    1.0000    1.0000       146
+weighted avg     1.0000    1.0000    1.0000       146
+
+
+[Normal (1.00x)] eye_brightness_best (Baru)
+  Accuracy=100.00%, Precision=100.00%, Recall=100.00%, F1=100.00%
+  Open salah diprediksi Closed: 0 / 73
+  Confusion Matrix: [[73, 0], [0, 73]]
+              precision    recall  f1-score   support
+
+      Closed     1.0000    1.0000    1.0000        73
+        Open     1.0000    1.0000    1.0000        73
+
+    accuracy                         1.0000       146
+   macro avg     1.0000    1.0000    1.0000       146
+weighted avg     1.0000    1.0000    1.0000       146
+
+
+[Terang (1.35x)] eye_best (Lama)
+  Accuracy=100.00%, Precision=100.00%, Recall=100.00%, F1=100.00%
+  Open salah diprediksi Closed: 0 / 73
+  Confusion Matrix: [[73, 0], [0, 73]]
+              precision    recall  f1-score   support
+
+      Closed     1.0000    1.0000    1.0000        73
+        Open     1.0000    1.0000    1.0000        73
+
+    accuracy                         1.0000       146
+   macro avg     1.0000    1.0000    1.0000       146
+weighted avg     1.0000    1.0000    1.0000       146
+
+
+[Terang (1.35x)] eye_brightness_best (Baru)
+  Accuracy=100.00%, Precision=100.00%, Recall=100.00%, F1=100.00%
+  Open salah diprediksi Closed: 0 / 73
+  Confusion Matrix: [[73, 0], [0, 73]]
+              precision    recall  f1-score   support
+
+      Closed     1.0000    1.0000    1.0000        73
+        Open     1.0000    1.0000    1.0000        73
+
+    accuracy                         1.0000       146
+   macro avg     1.0000    1.0000    1.0000       146
+weighted avg     1.0000    1.0000    1.0000       146
+
+
+==============================================================================
+4. Kesimpulan:
+   Pada simulasi gelap 0.50x, model lama (100.00%, Open->Closed: 0) dan model baru (100.00%, Open->Closed: 0) menunjukkan performa setara; perlu pengujian langsung di webcam pada kondisi kamar redup.

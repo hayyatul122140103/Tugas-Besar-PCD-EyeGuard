@@ -1,0 +1,46 @@
+LAPORAN STUDI ABLASI PREPROCESSING YOLO26n-cls
+================================================================================
+
+Referensi Model Lengkap (A) dari evaluasi utama:
+  - Eye  (CLAHE + Letterbox 224)        : Acc=100.00%, F1=100.00%
+  - Yawn (YuNet Crop + CLAHE + Pad 224) : Acc=99.32%, F1=99.31%
+
+--------------------------------------------------------------------------------
+Eksperimen     : eye_no_clahe (eye)
+Preprocessing  : Tanpa CLAHE; hanya letterbox padding 224x224 + augmentasi train standar
+Jumlah Test    : 146
+Accuracy       : 100.00%
+Precision(M)   : 100.00%
+Recall(M)      : 100.00%
+F1-Score(M)    : 100.00%
+Confusion Mat  : [[73, 0], [0, 73]]
+Waktu Training : 794.6s (batch=4)
+Waktu Evaluasi : 3.1s
+Bobot Tersimpan: D:\TUBES pcd\runs\ablation\weights\eye_no_clahe_best.pt
+
+--------------------------------------------------------------------------------
+Eksperimen     : yawn_no_clahe (yawn)
+Preprocessing  : Tanpa CLAHE; YuNet face crop (margin 12%) + letterbox padding 224x224 + augmentasi train
+Jumlah Test    : 146
+Accuracy       : 99.32%
+Precision(M)   : 99.32%
+Recall(M)      : 99.32%
+F1-Score(M)    : 99.31%
+Confusion Mat  : [[73, 0], [1, 72]]
+Waktu Training : 439.9s (batch=4)
+Waktu Evaluasi : 3.14s
+Bobot Tersimpan: D:\TUBES pcd\runs\ablation\weights\yawn_no_clahe_best.pt
+
+--------------------------------------------------------------------------------
+Eksperimen     : yawn_no_yunet (yawn)
+Preprocessing  : Tanpa YuNet face crop (frame utuh); CLAHE + letterbox padding 224x224 + augmentasi train
+Jumlah Test    : 146
+Accuracy       : 99.32%
+Precision(M)   : 99.32%
+Recall(M)      : 99.32%
+F1-Score(M)    : 99.31%
+Confusion Mat  : [[73, 0], [1, 72]]
+Waktu Training : 1438.78s (batch=4)
+Waktu Evaluasi : 2.8s
+Bobot Tersimpan: D:\TUBES pcd\runs\ablation\weights\yawn_no_yunet_best.pt
+

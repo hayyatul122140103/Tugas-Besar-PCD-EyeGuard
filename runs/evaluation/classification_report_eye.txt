@@ -1,0 +1,29 @@
+Model        : D:\TUBES pcd\models\eye_best.pt
+Folder Test  : D:\TUBES pcd\dataset_eye\test
+Jumlah Sampel: 146 -> {'Closed': 73, 'Open': 73}
+Kelas Positif: Closed
+
+Accuracy          : 1.0000 (100.00%)
+Balanced Accuracy : 1.0000 (100.00%)
+Precision (Macro) : 1.0000
+Recall    (Macro) : 1.0000
+F1-Score  (Macro) : 1.0000
+F1-Score (Weight) : 1.0000
+Sensitivity (TPR) : 1.0000
+Specificity (TNR) : 1.0000
+MCC               : 1.0000
+ROC-AUC           : 1.0000
+
+Confusion Matrix (Urutan: ['Closed', 'Open']):
+[[73  0]
+ [ 0 73]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+      Closed     1.0000    1.0000    1.0000        73
+        Open     1.0000    1.0000    1.0000        73
+
+    accuracy                         1.0000       146
+   macro avg     1.0000    1.0000    1.0000       146
+weighted avg     1.0000    1.0000    1.0000       146

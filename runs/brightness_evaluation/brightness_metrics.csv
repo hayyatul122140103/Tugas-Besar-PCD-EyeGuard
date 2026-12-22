@@ -1,0 +1,9 @@
+condition,condition_label,model,samples,accuracy,precision,recall,f1_score,open_predicted_as_closed,confusion_matrix
+test_asli,Test Set Asli (dataset_eye/test),eye_best (Lama),146,1.0,1.0,1.0,1.0,0,"[[73, 0], [0, 73]]"
+test_asli,Test Set Asli (dataset_eye/test),eye_brightness_best (Baru),146,1.0,1.0,1.0,1.0,0,"[[73, 0], [0, 73]]"
+gelap,Gelap (0.50x),eye_best (Lama),146,1.0,1.0,1.0,1.0,0,"[[73, 0], [0, 73]]"
+gelap,Gelap (0.50x),eye_brightness_best (Baru),146,1.0,1.0,1.0,1.0,0,"[[73, 0], [0, 73]]"
+normal,Normal (1.00x),eye_best (Lama),146,1.0,1.0,1.0,1.0,0,"[[73, 0], [0, 73]]"
+normal,Normal (1.00x),eye_brightness_best (Baru),146,1.0,1.0,1.0,1.0,0,"[[73, 0], [0, 73]]"
+terang,Terang (1.35x),eye_best (Lama),146,1.0,1.0,1.0,1.0,0,"[[73, 0], [0, 73]]"
+terang,Terang (1.35x),eye_brightness_best (Baru),146,1.0,1.0,1.0,1.0,0,"[[73, 0], [0, 73]]"

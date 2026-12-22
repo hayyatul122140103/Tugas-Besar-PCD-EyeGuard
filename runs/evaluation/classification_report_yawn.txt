@@ -1,0 +1,29 @@
+Model        : D:\TUBES pcd\models\yawn_best.pt
+Folder Test  : D:\TUBES pcd\dataset_yawn\test
+Jumlah Sampel: 146 -> {'no_yawn': 73, 'yawn': 73}
+Kelas Positif: yawn
+
+Accuracy          : 0.9932 (99.32%)
+Balanced Accuracy : 0.9932 (99.32%)
+Precision (Macro) : 0.9932
+Recall    (Macro) : 0.9932
+F1-Score  (Macro) : 0.9932
+F1-Score (Weight) : 0.9932
+Sensitivity (TPR) : 0.9863
+Specificity (TNR) : 1.0000
+MCC               : 0.9864
+ROC-AUC           : 0.9996
+
+Confusion Matrix (Urutan: ['no_yawn', 'yawn']):
+[[73  0]
+ [ 1 72]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+     no_yawn     0.9865    1.0000    0.9932        73
+        yawn     1.0000    0.9863    0.9931        73
+
+    accuracy                         0.9932       146
+   macro avg     0.9932    0.9932    0.9932       146
+weighted avg     0.9932    0.9932    0.9932       146

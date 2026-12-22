@@ -1,0 +1,17 @@
+RINGKASAN EVALUASI DATA TEST KEDUA MODEL YOLO26n-cls
+===========================================================================
+
+Metrik                 | Model Mata (eye_best.pt) | Model Menguap (yawn_best.pt)
+---------------------------------------------------------------------------
+Jumlah Data Test       | 146                      | 146                       
+Accuracy               | 100.00%                  | 99.32%                    
+Balanced Accuracy      | 100.00%                  | 99.32%                    
+Precision (Macro)      | 100.00%                  | 99.32%                    
+Recall (Macro)         | 100.00%                  | 99.32%                    
+F1-Score (Macro)       | 100.00%                  | 99.31%                    
+F1-Score (Weighted)    | 100.00%                  | 99.31%                    
+Sensitivity (TPR)      | 100.00%                  | 98.63%                    
+Specificity (TNR)      | 100.00%                  | 100.00%                   
+MCC                    | 1.0                      | 0.986394                  
+ROC-AUC                | 1.0                      | 0.999625                  
+
